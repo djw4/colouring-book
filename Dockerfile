@@ -1,4 +1,4 @@
-FROM python:3.12.3-slim as build
+FROM python:3.14.7-slim as build
 
 WORKDIR /src
 
@@ -9,7 +9,7 @@ RUN pip3 install --upgrade pipenv
 RUN pipenv requirements > /src/requirements.txt
 
 
-FROM python:3.12.3-slim
+FROM python:3.14.7-slim
 
 ARG APP_VERSION
 ENV APP_VERSION=$APP_VERSION
